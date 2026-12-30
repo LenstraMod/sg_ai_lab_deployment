@@ -29,6 +29,7 @@ file = st.file_uploader("Upload gambar pakaian anda", type=["png","jpg","jpeg"])
 invert = st.checkbox("Image has a light background", value=True)
 
 test_slider = st.slider("Test Slider", min_value=0,max_value=100,value=50)
+test_slider = st.slider("Test Slider", min_value=0,max_value=100,value=50)
 
 if file:
     image = Image.open(file)
